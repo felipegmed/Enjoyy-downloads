@@ -10,14 +10,18 @@ Versão de teste, para Windows de 64 bits. Esta página tem só o programa, sem 
 ENJOYY - versão de teste
 
 O Enjoyy transforma os botões e analógicos do controle em teclas do teclado e ações do mouse.
-Precisa do Windows de 64 bits. Não precisa instalar nada.
+Precisa do Windows de 64 bits.
 
-COMO ABRIR
+COMO INSTALAR
 1. Extraia esta pasta (botão direito no arquivo .zip > Extrair tudo).
 2. Abra o Enjoyy.exe.
 3. Se aparecer "O Windows protegeu o computador", clique em Mais informações e em Executar assim mesmo.
    Isso acontece porque o programa não tem assinatura digital.
    Se o antivírus bloquear, não desligue a proteção: avise quem mandou o arquivo.
+4. Escolha a pasta e os atalhos (área de trabalho e menu Iniciar) e clique em Instalar.
+   Depois disso, pode apagar os arquivos baixados.
+   Se preferir, clique em Usar sem instalar.
+   Se já usa uma versão anterior, encerre-a antes: botão direito no ícone ao lado do relógio > Sair.
 
 COMO USAR
 1. Feche o JoyToKey, se você usa.
@@ -39,6 +43,7 @@ O QUE CONTAR DEPOIS DO TESTE
 - O nome do jogo e a versão do Windows (10 ou 11).
 
 PARA REMOVER
-Desligue "Iniciar com o Windows" em Opções, se tiver ligado, encerre o Enjoyy e apague esta pasta.
+Nas Configurações do Windows, abra Aplicativos instalados, procure Enjoyy e escolha Desinstalar.
+Se usou sem instalar, desligue "Iniciar com o Windows" em Opções, encerre o Enjoyy e apague a pasta.
 Os perfis ficam em Documentos\Enjoyy e o histórico em %LOCALAPPDATA%\Enjoyy.
 ```
